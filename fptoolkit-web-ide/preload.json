@@ -1,0 +1,81 @@
+{
+ "note": "compiler files fetched up front, with a progress bar",
+ "files": [
+  {
+   "url": "emception/cecdfcda360457a8f204.br",
+   "size": 23510428
+  },
+  {
+   "url": "emception/9c6f88f14b1ca01cd2a3.a",
+   "size": 6209488
+  },
+  {
+   "url": "emception/770a53c29432c92364e8.a",
+   "size": 3128288
+  },
+  {
+   "url": "emception/4c353481d4a4d217faf3.a",
+   "size": 3123758
+  },
+  {
+   "url": "emception/02a1e1da31f4dbcf92cf.a",
+   "size": 1239542
+  },
+  {
+   "url": "emception/936acf34f9406ab0a6f8.a",
+   "size": 918294
+  },
+  {
+   "url": "emception/f0283badd42fe745cbe4.wasm",
+   "size": 804447
+  },
+  {
+   "url": "emception/68a84a9f1afc575af7fa.a",
+   "size": 530834
+  },
+  {
+   "url": "emception/emception.worker.bundle.worker.js",
+   "size": 530681
+  },
+  {
+   "url": "emception/9d1e542b80004e27297f.wasm",
+   "size": 146837
+  },
+  {
+   "url": "emception/65483916311c903881d2.a",
+   "size": 81204
+  },
+  {
+   "url": "emception/5de9254458072f582a9c.a",
+   "size": 39268
+  },
+  {
+   "url": "emception/94c22103400127179679.a",
+   "size": 39098
+  },
+  {
+   "url": "emception/e6bcedba8c951c670fa8.a",
+   "size": 38742
+  },
+  {
+   "url": "emception/da352a2e4b1a38aed21a.a",
+   "size": 28932
+  },
+  {
+   "url": "emception/8cb0ec04369d2ee7bc3b.a",
+   "size": 24778
+  },
+  {
+   "url": "emception/65502b6412f21c86f425.a",
+   "size": 18656
+  },
+  {
+   "url": "sdl3-web/sdl3-sysroot.pack",
+   "size": 5402771
+  },
+  {
+   "url": "FPToolkit_sdl3.c",
+   "size": 120363
+  }
+ ]
+}
